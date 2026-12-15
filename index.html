@@ -170,7 +170,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:rgba(233,180,7
 .seg{display:flex;gap:8px;background:var(--ink-2);padding:6px;border-radius:13px;border:1px solid var(--line)}
 .seg button{flex:1;background:none;border:0;color:var(--muted);padding:11px;border-radius:9px;font-size:15px;font-weight:700;cursor:pointer;transition:.18s}
 .seg button.is-on{background:rgba(200,16,46,.9);color:#fff;box-shadow:0 10px 22px -14px rgba(200,16,46,.9)}
-.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;-ms-overflow-style:none}
+.days::-webkit-scrollbar{height:0;display:none}
 .day{flex:0 0 auto;min-width:74px;text-align:center;padding:10px 8px;border-radius:12px;border:1px solid var(--line);background:var(--ink-2);cursor:pointer;transition:.18s}
 .day b{display:block;font-family:var(--font-en);font-size:19px}
 .day span{font-size:12px;color:var(--dim)}
